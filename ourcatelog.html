@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Our Catelog - Phulera Marbles Pvt. Ltd.</title>
+  <meta name="description" content="Explore Phulera Marbles Product Catelog and Handicraft Catelog.">
+  <meta name="keywords" content="Product Catelog, Handicraft Catelog, Phulera Marbles, Granite, Marble, Stone Handicrafts">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo.png" rel="icon">
+  <link href="assets/img/logo.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="./assets/css/main.css" rel="stylesheet">
+  <link href="./assets/css/media.css" rel="stylesheet">
+
+  <style>
+    .catelog-section {
+      padding: 70px 0;
+      background-color: #f8f9fa;
+    }
+
+    .catelog-block {
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+      border: 1px solid rgba(185, 149, 99, 0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .catelog-block:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.14);
+    }
+
+    .catelog-image {
+      position: relative;
+      height: 290px;
+      overflow: hidden;
+    }
+
+    .catelog-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .catelog-block:hover .catelog-image img {
+      transform: scale(1.06);
+    }
+
+    .catelog-badge {
+      position: absolute;
+      top: 16px;
+      left: 16px;
+      background: #b99563;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      padding: 6px 14px;
+      border-radius: 30px;
+    }
+
+    .catelog-body {
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .catelog-body h2 {
+      font-size: 26px;
+      font-weight: 700;
+      color: #1c4b56;
+      margin-bottom: 12px;
+    }
+
+    .catelog-body p {
+      color: #555555;
+      font-size: 15px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .catelog-highlights {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 25px 0;
+    }
+
+    .catelog-highlights li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: #333333;
+      margin-bottom: 8px;
+    }
+
+    .catelog-highlights li i {
+      color: #b99563;
+      font-size: 16px;
+    }
+
+    .catelog-actions {
+      margin-top: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-catelog-primary {
+      background: #b99563;
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .btn-catelog-primary:hover {
+      background: #292927;
+      color: #ffffff;
+    }
+
+    .btn-catelog-outline {
+      border: 1.5px solid #b99563;
+      color: #b99563;
+      background: transparent;
+      padding: 10px 22px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.3s ease, color 0.3s ease;
+    }
+
+    .btn-catelog-outline:hover {
+      background: #b99563;
+      color: #ffffff;
+    }
+  </style>
+</head>
+
+<body class="catelog-page">
+  <a href="https://wa.me/918426962428"
+     class="whatsapp_float"
+     target="_blank"
+     aria-label="Chat on WhatsApp">
+    <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp">
+    <span>CHAT</span>
+  </a>
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="header-container container position-relative d-flex align-items-center justify-content-between">
+      <div class="logo">
+        <a href="index.html"><img src="./assets/img/finalresult.png" alt="Site Logo"></a>
+      </div>
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li class="dropdown"><a href="#"><span>Products</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+            <ul>
+              <li><a href="granite.html">Granite</a></li>
+              <li><a href="exoticgranite.html">Exotic Granite</a></li>
+              <li><a href="marble.html">Marble</a></li>
+              <li><a href="sandstone.html">Sandstone</a></li>
+              <li><a href="kotastone.html">Kota Stone</a></li>
+              <li><a href="handicraft.html">Handicraft</a></li>
+            </ul>
+          </li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li>
+            <a class="btn-getstarted" href="./ourcatelog.html">Our Catalogue</a>
+          </li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <!-- Page Title -->
+    <div class="page-title dark-background" style="background-image: url('./assets/img/slider/slider1.webp');">
+      <div class="container position-relative">
+        <h1>Our Catelog</h1>
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Our Catelog</li>
+          </ol>
+        </nav>
+      </div>
+    </div><!-- End Page Title -->
+
+    <!-- Catelog Blocks Section -->
+    <section id="our-catelog" class="catelog-section section">
+      <div class="container">
+        <div class="container section-title">
+          <div><span>Explore Our Catelogs</span></div>
+        </div>
+
+        <div class="row g-4 mt-2">
+          <!-- Block 1: Product Catelog -->
+          <div class="col-lg-6 col-md-6">
+            <section id="product-catelog" class="catelog-block p-0">
+              <div class="catelog-image">
+                <img src="./assets/img/productimage/granites/Lakha-Red.png" alt="Product Catelog - Granite, Marble & Natural Stones">
+                <span class="catelog-badge">Natural Stones</span>
+              </div>
+              <div class="catelog-body">
+                <h2>Product Catelog</h2>
+                <p>Explore our complete range of premium Granite, Exotic Granite, Marble, Sandstone, and Kota Stone crafted for residential and commercial spaces.</p>
+                <ul class="catelog-highlights">
+                  <li><i class="bi bi-check-circle-fill"></i> Granite &amp; Exotic Granite Collection</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Indian &amp; Imported Marble Slabs</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Sandstone &amp; Kota Stone Varieties</li>
+                </ul>
+                <div class="catelog-actions">
+                  <a href="./assets/catelog/phulera products.pdf" target="_blank" rel="noopener noreferrer" class="btn-catelog-primary">
+                    <i class="bi bi-file-earmark-pdf-fill"></i> View Product Catelog
+                  </a>
+                  <a href="./granite.html" class="btn-catelog-outline">
+                    <i class="bi bi-grid-fill"></i> Browse Products
+                  </a>
+                </div>
+              </div>
+            </section>
+          </div><!-- End Block 1 -->
+
+          <!-- Block 2: Handicraft Catelog -->
+          <div class="col-lg-6 col-md-6">
+            <section id="handicraft-catelog" class="catelog-block p-0">
+              <div class="catelog-image">
+                <img src="./assets/img/productimage/handicraft/first33/CarvedStoneLanter.jpeg" alt="Handicraft Catelog - Handcrafted Stone & Marble Art">
+                <span class="catelog-badge">Artisan Collection</span>
+              </div>
+              <div class="catelog-body">
+                <h2>Handicraft Catelog</h2>
+                <p>Discover timeless handcrafted marble and stone creations made by skilled artisans—perfect for luxury interiors, gifting, and architectural decor.</p>
+                <ul class="catelog-highlights">
+                  <li><i class="bi bi-check-circle-fill"></i> Carved Stone Lanterns &amp; Aroma Diffusers</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Marble Statues, Planters &amp; Decor Pieces</li>
+                  <li><i class="bi bi-check-circle-fill"></i> Custom Handcrafted Designs Available</li>
+                </ul>
+                <div class="catelog-actions">
+                  <a href="./assets/catelog/Handicrafts Catalogue_compressed.pdf.pdf" target="_blank" rel="noopener noreferrer" class="btn-catelog-primary">
+                    <i class="bi bi-file-earmark-pdf-fill"></i> View Handicraft Catelog
+                  </a>
+                  <a href="./handicraft.html" class="btn-catelog-outline">
+                    <i class="bi bi-grid-fill"></i> Browse Handicrafts
+                  </a>
+                </div>
+              </div>
+            </section>
+          </div><!-- End Block 2 -->
+        </div>
+      </div>
+    </section><!-- End Catelog Blocks Section -->
+  </main>
+
+  <footer id="footer" class="footer position-relative dark-background">
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="d-flex align-items-center">
+            <h4>Connect Us</h4>
+          </a>
+          <div class="footer-contact pt-3 footercontent">
+            <p>F-203/204, 3rd Phase, RIICO Industrial Area Madanganj, Kishangarh - 305801, Rajasthan (Ajmer), India </p>
+            <p></p>
+            <a href="tel:+918426962428"><p class="mt-3"><strong>Phone:</strong> <span>+91-8426962428 / +91-9414010987</span></p></a>
+            <a href="mailto:connect@phuleramarbles.com"><p><strong>Email:</strong> <span>connect@phuleramarbles.com</span></p></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="index.html">Home</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="about.html">About us</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="gallery.html">Gallery</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="faq.html">FAQ</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Product</h4>
+          <ul>
+            <li><i class="bi bi-chevron-right"></i> <a href="granite.html">Granite</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="exoticgranite.html">Exotic Granite</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="marble.html">Marble</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="sandstone.html">Sandstone</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="kotastone.html">Kota Stone</a></li>
+            <li><i class="bi bi-chevron-right"></i> <a href="handicraft.html">Handicraft</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4 col-md-12">
+          <h4>Follow Us</h4>
+          <p>You can follow us on social media</p>
+          <div class="social-links d-flex">
+            <a href="https://www.facebook.com/profile.php?id=100092173102437"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/phulera_marbles_pvt_ltd/"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.linkedin.com/company/phulera-marbles-pvt.-ltd/?viewAsMember=true"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Phulera Marbles Pvt Ltd</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed by <a href="tel:9024881021">Somesh</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
