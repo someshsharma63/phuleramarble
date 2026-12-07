@@ -51,11 +51,16 @@
 /*--------------------------------------------------------------
 # General Styling & Shared Classes
 --------------------------------------------------------------*/
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
 body {
   color: var(--default-color);
   background-color: var(--background-color);
    font-family: "Poppins";
-    overflow-x: hidden;
     
 
 }
@@ -8552,10 +8557,12 @@ font-size: 2.8rem;
 }
 .carousel-caption
 {
-      position: absolute;
-    right: 0;
-    bottom: 10rem;
-    /* left: 30% !important; */
+    position: absolute;
+    left: 8%;
+    right: 8%;
+    top: 50%;
+    bottom: auto;
+    transform: translateY(-45%);
     padding-top: 1.25rem;
     padding-bottom: 1.25rem;
     color: var(--bs-carousel-caption-color);
@@ -8563,7 +8570,8 @@ font-size: 2.8rem;
 }
 .carousel-caption h5
 {
-  font-size: 5rem;
+  font-size: clamp(1.85rem, 5vw, 5rem);
+  line-height: 1.15;
   text-align: left;
 }
 .myslider h1
@@ -8744,7 +8752,8 @@ i.mobile-nav-toggle.d-xl-none.bi.bi-list {
 }
 .sliderimages img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
   display: block;
 }
 .carousel-caption {
@@ -8785,19 +8794,28 @@ i.mobile-nav-toggle.d-xl-none.bi.bi-list {
 }
 .ourvisionimage
 {
-  width: 500px;
-  height: 350px;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 0 auto;
 }
 .ourvisionimage img
 {
   width: 100%;
-  height: 100%;
+  height: auto;
+  max-height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 .process {
     box-shadow: 4px 4px 10px gray;
     padding: 20px;
     border-radius: 10px;
     text-align: center;
+    height: 100%;
+}
+.manufacturing_start {
+    height: 100%;
 }
 .manufacturing_start .process h3
 {
@@ -8811,7 +8829,7 @@ i.mobile-nav-toggle.d-xl-none.bi.bi-list {
   font-size: 14px;
 }
 section#manufacture_process {
-    padding: 3rem;
+    padding: 3rem 0;
     background-color: whitesmoke;
 }
 
@@ -8833,16 +8851,29 @@ section#manufacture_process {
 .content li
 {
   list-style: none;
-  white-space: nowrap;
+  white-space: normal;
+  word-break: break-word;
   font-size: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.content li > div
+{
+  flex: 1;
+  min-width: 0;
+  line-height: 1.6;
 }
 .content span
 {
-  font-size: 30px;
+  font-size: 24px;
   border: 2px solid;
-  width: 60px;
-  height: 60px;
-padding: 6px 6px 0 6px;
+  width: 50px;
+  height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
   color: #b99563;
 }
 .content ul
