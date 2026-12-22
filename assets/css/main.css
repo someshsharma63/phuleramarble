@@ -8572,8 +8572,13 @@ font-size: 2.8rem;
 {
   font-size: clamp(1.85rem, 5vw, 5rem);
   line-height: 1.15;
-  text-align: left;
+  text-align: center;
 }
+.carousel-inner p
+{
+  text-align: center !important;
+}
+
 .myslider h1
 {
   font-size: 60px;
@@ -8768,6 +8773,10 @@ i.mobile-nav-toggle.d-xl-none.bi.bi-list {
   border: none;
   padding: 1rem 3rem;
 }
+.contactusbtn
+{
+  text-align: center;
+}
 
 .whatsapp_float {
   position: fixed;
@@ -8883,7 +8892,7 @@ section#manufacture_process {
 }
 .carousel-inner p
 {
-  text-align: left !important;
+
   font-family: webkit-body;
 }
 .carousel-inner h5
